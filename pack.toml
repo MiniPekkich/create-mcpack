@@ -1,0 +1,13 @@
+name = "TechNova"
+author = "MiniPekkich69"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "501b9bf7d126e122f573ca65ee00624743013d89453afa9aee5d6ff5b8dc499c"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

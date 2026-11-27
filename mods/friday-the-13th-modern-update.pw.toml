@@ -1,0 +1,13 @@
+name = "Friday The 13th refreshed"
+filename = "Friday_Jason_1.21.1_Neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "16e6900f385cca550be0970d8a682481110cd999"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7649004
+project-id = 1466504
