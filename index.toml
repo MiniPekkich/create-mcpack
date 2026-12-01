@@ -605,6 +605,11 @@ hash = "1260d7365988c968f614711ac0fcb737ac5460c5074c8b8a1c731617863a07f6"
 metafile = true
 
 [[files]]
+file = "mods/uiinpuis-craftable-invisible-item-frames.pw.toml"
+hash = "e041dfd42f62373755a2c0278e8e84df23718fab531ba0714d7afa7bdd2f3bee"
+metafile = true
+
+[[files]]
 file = "mods/vs-hose-connectors.pw.toml"
 hash = "52c86942f80b262807611743be5991c4dfe2df66041a6503a46266d9e7ed4b96"
 metafile = true
