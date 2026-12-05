@@ -266,6 +266,11 @@ hash = "ad1f77e1c24b2b07474122e1f14113531cf8fe63b16668e1dbe237920cbf099c"
 metafile = true
 
 [[files]]
+file = "mods/create-rolling-tones.pw.toml"
+hash = "ddef0dcf8688392f2466df8c2def631e31728ad178009431264958195c91aa14"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
 metafile = true
