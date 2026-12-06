@@ -540,6 +540,11 @@ hash = "fa4dc46583e1d2ce3b4f4fbfef0b299dba92b077f68e6419d8eef126b4eff825"
 metafile = true
 
 [[files]]
+file = "mods/sable-dynamic-lights.pw.toml"
+hash = "dfc0f3c78bbbf2123b4459ad3f1706c98799fed6ab445bdc915f4f5233a000d1"
+metafile = true
+
+[[files]]
 file = "mods/sable-floaters.pw.toml"
 hash = "c42baf8cbdfb0017d85efd255fd1211541af33a6ef2fd0d63a7107ff51753109"
 metafile = true
