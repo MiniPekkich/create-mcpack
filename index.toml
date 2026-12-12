@@ -605,6 +605,11 @@ hash = "65c41d1b44beac0643b10129ec2d6b60f456e8a55c6acf1740a932d39496b973"
 metafile = true
 
 [[files]]
+file = "mods/sound-physics-aeronautics.pw.toml"
+hash = "87d3dc3a06d04eac34019ee1e50821fb136558100fc05ec58e630f3333205633"
+metafile = true
+
+[[files]]
 file = "mods/spider-overhaul.pw.toml"
 hash = "0a3eb13dcb17341686dd5e19869d05dffb5d72faa3b411d0f6e4e2f3dc5b558f"
 metafile = true
