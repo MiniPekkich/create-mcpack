@@ -141,6 +141,11 @@ hash = "4abc8f3793ea18a02038b7587a09949480912f7231c2f696292dcbff78309ca9"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
+hash = "ff24f06362957db6d1499fbf9bc1e07294c1e443f0bd527342ce565f423a9082"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-offroad-addon-stickywheels.pw.toml"
 hash = "2775edce751c45495239dca97bd753311489b9b5187005277c1d5d959954c6e3"
 metafile = true
